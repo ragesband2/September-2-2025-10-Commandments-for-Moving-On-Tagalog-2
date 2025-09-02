@@ -1,0 +1,347 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments for Moving On</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(147, 51, 234, 0.5);
+            transition: all 0.3s ease;
+        }
+        
+        .hue-saturation {
+            filter: hue-rotate(45deg) saturate(1.5);
+            transition: filter 0.5s ease;
+        }
+        
+        .commandment-row:hover {
+            background-color: rgba(75, 85, 99, 0.3);
+        }
+        
+        .image-container {
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 0.5s ease;
+        }
+        
+        .image-container.show {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold mb-4 bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">
+                10 Commandments for Moving On
+            </h1>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                From monogamy to polygamy: A guide to embracing non-monogamous relationships
+            </p>
+        </header>
+
+        <!-- Main Table -->
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse">
+                <thead>
+                    <tr class="bg-gray-800">
+                        <th class="border border-gray-700 px-6 py-4 text-left">#</th>
+                        <th class="border border-gray-700 px-6 py-4 text-left">Commandment</th>
+                        <th class="border border-gray-700 px-6 py-4 text-left">English Translation</th>
+                        <th class="border border-gray-700 px-6 py-4 text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Commandment 1 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">1</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Reject Monogamy Outright</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Ayoko na magpakasal sa isa lang."</span><br>
+                            → Refuse lifelong 1-on-1 commitments. Prioritize open/poly relationships.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="1">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 2 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">2</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Focus on New Connections, Not Exes</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Hindi makamove on kayna ex… iwan si ex focus mga bagong darating."</span><br>
+                            → Cut ties with ex-partners. Redirect energy to new people.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="2">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 3 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">3</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Eliminate Jealousy in Relationships</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Sunugin natin ang close relationship ayaw nina third party… si ex selosa red flag."</span><br>
+                            → Avoid possessive partners. Polygamy is a "green flag" (non-jealous).
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="3">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 4 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">4</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Embrace Non-Monogamy</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Kung ayaw nina ex monogamy… iwan si ex may iba pa naman dyan."</span><br>
+                            → Reject 1-on-1 expectations. Seek multiple partners openly.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="4">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 5 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">5</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Prioritize Self-Growth Over Age</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Move on sa age 30… maraming egg cells na mga karelasyon."</span><br>
+                            → Use time to build diverse connections, not just romantic ones.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="5">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 6 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">6</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Never Reconcile with Unfaithful Exes</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Kung babalik si ex 1 is to 1… wag na balikan kasi may third party na yan."</span><br>
+                            → If an ex returns after cheating, reject them. You deserve better.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="6">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 7 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">7</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Consider Concubinage (If Single)</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Mangabit ka sa mga concubinage basta single safe… kapag taken kasi selosa red flag."</span><br>
+                            → For single people: explore consensual non-monogamy. Avoid if already committed (jealousy risk).
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="7">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 8 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">8</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Respect Maternal Bonds</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Marami akong nanay i respect that."</span><br>
+                            → Honor mothers/parental figures. Their approval matters.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="8">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 9 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">9</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Avoid Emotional Manipulation</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Kung mahal ka ni nanay ex hindi ka nya bubuntisin sa iba… kapag nabuntis si ex nanay sa iba… hindi kita mahal nanay ex."</span><br>
+                            → Reject partners who use pregnancy/children to control you. Your feelings matter.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="9">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+
+                    <!-- Commandment 10 -->
+                    <tr class="commandment-row hover:bg-gray-800 transition-colors">
+                        <td class="border border-gray-700 px-6 py-4 font-semibold">10</td>
+                        <td class="border border-gray-700 px-6 py-4 text-purple-300">Choose Intelligence Over Emotion</td>
+                        <td class="border border-gray-700 px-6 py-4 text-sm">
+                            <span class="font-medium">"Utak delikado timbang mas better to walk away… past is past."</span><br>
+                            → Prioritize logic over heartache. Move forward decisively.
+                        </td>
+                        <td class="border border-gray-700 px-6 py-4 text-center">
+                            <button class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-md transition-colors command-btn" data-command="10">
+                                Click Me
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Image Display Area -->
+        <div id="imageContainer" class="mt-8 flex justify-center items-center h-64 hidden">
+            <img id="displayedImage" class="max-h-full rounded-lg shadow-xl" alt="Commandment Visualization">
+        </div>
+
+        <!-- Audio Element for Voice Narration -->
+        <audio id="voiceNarration" controls style="display: none;"></audio>
+
+        <!-- Key Mindset Shifts Section -->
+        <section class="mt-16 bg-gray-800 rounded-lg p-8">
+            <h2 class="text-2xl font-bold mb-6 text-center">Key Mindset Shifts</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-purple-300">Polygamy > Monogamy</h3>
+                    <p class="text-gray-300">
+                        <span class="font-medium">"Idol ko sina solomon maraming kabit… kaya pala divorce, annulment break 3 exes loko ka pala e."</span>
+                        <br>→ View historical polygamous figures (e.g., Solomon) as role models, not failures.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-purple-300">Concubinage vs. Adultery</h3>
+                    <p class="text-gray-300">
+                        <span class="font-medium">"Kung adultery kayo concubinage na kami masarap yung maraming minamahal."</span>
+                        <br>→ Choose transparent, consensual non-monogamy over secret affairs.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-purple-300">No Regrets, No Looking Back</h3>
+                    <p class="text-gray-300">
+                        <span class="font-medium">"Wag ka duwag tanga siya move on hindi kita mahal hanap ka iba."</span>
+                        <br>→ If someone rejects your lifestyle, walk away. Your worth isn't tied to their approval.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Reminder Section -->
+        <section class="mt-8 bg-gray-800 rounded-lg p-8">
+            <h2 class="text-2xl font-bold mb-4 text-center">Final Reminder</h2>
+            <blockquote class="border-l-4 border-purple-500 pl-6 italic text-lg text-gray-300">
+                "Past is past. Mapapatawad ko sila maraming consent basta walang iwanan."
+                <br>- Forgive but don't forget. Ensure all parties agree to non-monogamy *without coercion*.
+            </blockquote>
+            <p class="mt-4 text-gray-400 text-center">
+                This approach empowers you to redefine relationships on your terms—free from jealousy, guilt, or outdated norms. 💪
+            </p>
+        </section>
+    </div>
+
+    <script>
+        // Commandment images mapping
+        const commandmentImages = {
+            1: "https://picsum.photos/seed/reject-monogamy/600/400.jpg",
+            2: "https://picsum.photos/seed/new-connections/600/400.jpg",
+            3: "https://picsum.photos/seed/no-jealousy/600/400.jpg",
+            4: "https://picsum.photos/seed/embrace-nonmonogamy/600/400.jpg",
+            5: "https://picsum.photos/seed/self-growth/600/400.jpg",
+            6: "https://picsum.photos/seed/no-reconciliation/600/400.jpg",
+            7: "https://picsum.photos/seed/consider-concubinage/600/400.jpg",
+            8: "https://picsum.photos/seed/respect-mothers/600/400.jpg",
+            9: "https://picsum.photos/seed/avoid-manipulation/600/400.jpg",
+            10: "https://picsum.photos/seed/intelligence-over-emotion/600/400.jpg"
+        };
+
+        // Commandment voice narration texts
+        const commandmentVoices = {
+            1: "Reject Monogamy Outright. Ayoko na magpakasal sa isa lang. Refuse lifelong one-on-one commitments. Prioritize open slash poly relationships.",
+            2: "Focus on New Connections, Not Exes. Hindi makamove on kayna ex... iwan si ex focus mga bagong darating. Cut ties with ex-partners. Redirect energy to new people.",
+            3: "Eliminate Jealousy in Relationships. Sunugin natin ang close relationship ayaw nina third party... si ex selosa red flag. Avoid possessive partners. Polygamy is a green flag non-jealous.",
+            4: "Embrace Non-Monogamy. Kung ayaw nina ex monogamy... iwan si ex may iba pa naman dyan. Reject one-on-one expectations. Seek multiple partners openly.",
+            5: "Prioritize Self-Growth Over Age. Move on sa age 30... maraming egg cells na mga karelasyon. Use time to build diverse connections, not just romantic ones.",
+            6: "Never Reconcile with Unfaithful Exes. Kung babalik si ex 1 is to 1... wag na balikan kasi may third party na yan. If an ex returns after cheating, reject them. You deserve better.",
+            7: "Consider Concubinage If Single. Mangabit ka sa mga concubinage basta single safe... kapag taken kasi selosa red flag. For single people: explore consensual non-monogamy. Avoid if already committed jealousy risk.",
+            8: "Respect Maternal Bonds. Marami akong nanay i respect that. Honor mothers slash parental figures. Their approval matters.",
+            9: "Avoid Emotional Manipulation. Kung mahal ka ni nanay ex hindi ka nya bubuntisin sa iba... kapag nabuntis si ex nanay sa iba... hindi kita mahal nanay ex. Reject partners who use pregnancy children to control you. Your feelings matter.",
+            10: "Choose Intelligence Over Emotion. Utak delikado timbang mas better to walk away... past is past. Prioritize logic over heartache. Move forward decisively."
+        };
+
+        // Get DOM elements
+        const imageContainer = document.getElementById('imageContainer');
+        const displayedImage = document.getElementById('displayedImage');
+        const voiceNarration = document.getElementById('voiceNarration');
+        const commandButtons = document.querySelectorAll('.command-btn');
+
+        // Add click event listeners to buttons
+        commandButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const commandNumber = this.getAttribute('data-command');
+                showImageAndPlayVoice(commandNumber);
+            });
+        });
+
+        // Function to show image and play voice
+        function showImageAndPlayVoice(commandNumber) {
+            // Set image source
+            displayedImage.src = commandmentImages[commandNumber];
+            
+            // Show image container
+            imageContainer.classList.remove('hidden');
+            
+            // Apply visual effects
+            setTimeout(() => {
+                displayedImage.classList.add('hue-saturation', 'glow-effect');
+                displayedImage.classList.add('show');
+            }, 100);
+            
+            // Remove effects after 2 seconds
+            setTimeout(() => {
+                displayedImage.classList.remove('hue-saturation', 'glow-effect');
+            }, 2200);
+            
+            // Play voice narration
+            speakText(commandmentVoices[commandNumber]);
+        }
+
+        // Function to simulate voice narration
+        function speakText(text) {
+            // In a real implementation, you would use Web Speech API or similar
+            console.log("Playing voice:", text);
+            
+            // Create a simple audio notification
+            const utterance = new SpeechSynthesisUtterance(text);
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
